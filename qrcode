@@ -1,0 +1,4 @@
+import qrcode
+image=qrcode.("nayana")
+image.save("eik_qr.png")
+print("QR code generation successfull")
